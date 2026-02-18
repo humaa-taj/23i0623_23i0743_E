@@ -51,11 +51,7 @@
 
 Spaces, tabs, and newlines are ignored (except inside string literals).
 
----
 
-Here’s a clean, short **Markdown version** for your README 👇
-
----
 
 # Requirements
 
