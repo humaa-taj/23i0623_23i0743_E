@@ -1,0 +1,14 @@
+Identifier_1  X  Y_2026
+123  +456  -789
+3.14159  +2.718  -0.001  1e6  2.3E-4
+true false
+( ) { } [ ] , ; :
+
+1.2345678      ## ERROR: too many fractional digits
+12.            ## ERROR: missing fractional part
+.789           ## ERROR: missing integer part
+1.2e           ## ERROR: incomplete exponent (will produce multiple tokens or error)
+true           ## ERROR: not a boolean (must be lowercase)
+lowercase      ## ERROR: identifier must start with uppercase
+@invalid       ## ERROR: invalid character '@'
+ThisIdentifierIsWayTooLongAndExceedsThirtyOneCharacters  ## ERROR: too long

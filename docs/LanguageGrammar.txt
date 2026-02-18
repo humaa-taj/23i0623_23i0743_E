@@ -1,0 +1,227 @@
+===============================================================================
+1. LANGUAGE GRAMMAR
+===============================================================================
+
+This document specifies the lexical grammar of the custom language recognized by the ManualScanner. 
+The scanner recognizes 7 token types: 
+IDENTIFIER
+INTEGER
+FLOAT
+BOOLEAN
+PUNCTUATOR
+SINGLE_LINE_COMMENT
+WHITESPACE
+
+-------------------------------------------------------------------------------
+1.1 IDENTIFIERS
+-------------------------------------------------------------------------------
+
+Regex: [A-Z][a-z0-9_]{0,30}
+
+Rules:
+* Must start with an uppercase letter (A-Z)
+* Followed by zero or more lowercase letters (a-z), digits (0-9), or underscores (_)
+* Maximum total length: 31 characters
+
+Valid Examples:
+  Count
+  Variable1
+  X
+  Total_sum_2024
+  FirstName
+  Student_ID
+  TempValue
+
+Invalid Examples:
+  count        (starts with lowercase)
+  _Variable    (starts with underscore)
+  2Count       (starts with digit)
+  myVariable   (starts with lowercase)
+  First-Name   (contains hyphen)
+  VeryLongIdentifierThatExceedsThirtyOneCharacters  (exceeds 31 chars)
+
+-------------------------------------------------------------------------------
+1.2 INTEGER LITERALS
+-------------------------------------------------------------------------------
+
+Regex: [+-]?[0-9]+
+
+Rules:
+* Optional '+' or '-' sign
+* Must consist of digits only (0-9)
+* No decimal point or comma allowed
+
+Valid Examples:
+  42
+  +100
+  -567
+  0
+
+Invalid Examples:
+  12.34       (contains decimal)
+  1,000       (contains comma)
+  +          (sign alone)
+
+-------------------------------------------------------------------------------
+1.3 FLOATING-POINT LITERALS
+-------------------------------------------------------------------------------
+
+Regex: [+-]?[0-9]+\.[0-9]{1,6}([eE][+-]?[0-9]+)?
+
+Rules:
+* Optional '+' or '-' sign
+* At least one digit before decimal point
+* 1 to 6 digits after decimal point
+* Optional exponent using e or E, followed by optional sign and digits
+
+Valid Examples:
+  3.14
+  +2.5
+  -0.123456
+  1.5e10
+  2.0E-3
+
+Invalid Examples:
+  3.           (missing digits after decimal)
+  .14          (missing digits before decimal)
+  1.2345678    (more than 6 digits after decimal)
+  1.2.3        (multiple decimal points)
+
+-------------------------------------------------------------------------------
+1.4 BOOLEAN LITERALS
+-------------------------------------------------------------------------------
+
+Regex: (true|false)
+
+Rules:
+* Only lowercase 'true' or 'false' accepted
+* Case-sensitive
+
+Valid Examples:
+  true
+  false
+
+Invalid Examples:
+  True
+  FALSE
+  trueValue
+
+-------------------------------------------------------------------------------
+1.5 PUNCTUATORS
+-------------------------------------------------------------------------------
+
+Regex: [(){}\[\],;:]
+
+Rules:
+* Single-character symbols used for grouping, separation, or statements
+* Includes: ( ) { } [ ] , ; :
+
+Valid Examples:
+  (
+  )
+  {
+  }
+  [
+  ]
+  ,
+  ;
+  :
+
+Invalid Examples:
+  ::
+  ;; 
+  ({)
+
+-------------------------------------------------------------------------------
+1.6 SINGLE-LINE COMMENTS
+-------------------------------------------------------------------------------
+
+Regex: ##[^\n]*
+
+Rules:
+* Start with double hash '##'
+* Continue until newline
+* Single '#' is invalid
+
+Valid Examples:
+  ## This is a comment
+  ##123abc
+  ##
+
+Invalid Examples:
+  # Single hash
+ 
+
+-------------------------------------------------------------------------------
+1.7 WHITESPACE
+-------------------------------------------------------------------------------
+
+Regex: [ \t\r\n]+
+
+Rules:
+* Spaces, tabs, carriage returns, and newlines
+* Tracked for line/column but skipped in token output
+
+
+===============================================================================
+2. TOKEN MATCHING PRIORITY
+===============================================================================
+
+1. Single-line comments
+2. Whitespace
+3. Floating-point literals
+4. Integer literals
+5. Boolean literals
+6. Identifiers
+7. Punctuators
+
+* Longer matches take precedence over shorter ones (Longest Match Principle)
+* Multi-character tokens are always matched before single-character tokens
+
+===============================================================================
+3. ERROR HANDLING
+===============================================================================
+
+The scanner detects and reports lexical errors such as:
+
+* Invalid characters (@, $, etc.)
+* Malformed literals (multiple decimals, unterminated strings)
+* Invalid identifiers (wrong starting character, exceeding 31 characters)
+* Exceeding decimal digits in floating-point numbers
+
+Errors include line, column, lexeme, and reason.
+
+===============================================================================
+4. SYMBOL TABLE
+===============================================================================
+
+* Stores all valid tokens except whitespace and comments
+* Each entry contains:
+  - Name
+  - Token Type
+  - First occurrence line and column
+  - Frequency count
+
+
+===============================================================================
+5. ERROR RECOVERY
+===============================================================================
+
+When an error is detected:
+1. The error is reported with type, location, lexeme, and reason
+2. The scanner skips the invalid character or token
+3. Scanning continues from the next valid character
+
+
+===============================================================================
+6. IMPLEMENTATION NOTES
+===============================================================================
+
+* The scanner uses a table-driven DFA for token recognition
+* 9 accepting states in the DFA correspond to the 7 token types
+* Longest match principle is implemented by continuing DFA simulation
+* Whitespace is tracked but skipped in output
+* Comments are removed and counted separately
+* Symbol table stores all valid tokens (IDENTIFIER, INTEGER, FLOAT, BOOLEAN, PUNCTUATOR)
+
+===============================================================================

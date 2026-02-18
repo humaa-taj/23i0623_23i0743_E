@@ -1,0 +1,4 @@
+## A more complex mixture
+Result = Total( 42, 3.14 ) [ true, false ] { -100, 2.5e2 } ;
+        
+Point2D( X_coord, Y_coord )  ## end

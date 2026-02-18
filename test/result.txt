@@ -1,0 +1,770 @@
+PS D:\cc> java src/main.java test/test1.lang
+
+========== TOKEN LIST ==========
+<IDENTIFIER, "Variable", Line: 2, Col: 1>
+<IDENTIFIER, "X", Line: 2, Col: 12>
+<IDENTIFIER, "Total_sum_2024", Line: 2, Col: 16>
+<INTEGER, "42", Line: 3, Col: 1>
+<INTEGER, "+100", Line: 3, Col: 5>
+<INTEGER, "-567", Line: 3, Col: 11>
+<INTEGER, "0", Line: 3, Col: 17>
+<FLOAT, "3.14", Line: 4, Col: 1>
+<FLOAT, "+2.5", Line: 4, Col: 7>
+<FLOAT, "-0.123456", Line: 4, Col: 13>
+<FLOAT, "1.5e10", Line: 4, Col: 24>
+<FLOAT, "2.0E-3", Line: 4, Col: 32>
+<BOOLEAN, "true", Line: 5, Col: 1>
+<BOOLEAN, "false", Line: 5, Col: 7>
+<PUNCTUATOR, "(", Line: 6, Col: 1>
+<PUNCTUATOR, ")", Line: 6, Col: 3>
+<PUNCTUATOR, "{", Line: 6, Col: 5>
+<PUNCTUATOR, "}", Line: 6, Col: 7>
+<PUNCTUATOR, "[", Line: 6, Col: 9>
+<PUNCTUATOR, "]", Line: 6, Col: 11>
+<PUNCTUATOR, ",", Line: 6, Col: 13>
+<PUNCTUATOR, ";", Line: 6, Col: 15>
+<PUNCTUATOR, ":", Line: 6, Col: 17>
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 23
+Lines Processed: 6
+Comments Removed: 1
+Errors Found: 0
+
+Token Counts by Type:
+----------------------------------------
+INTEGER                  : 4
+FLOAT                    : 5
+IDENTIFIER               : 3
+BOOLEAN                  : 2
+PUNCTUATOR               : 9
+========================================
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line First Col  Frequency
+==================================================================================
+Variable             IDENTIFIER      Line: 2     Col: 1     Frequency: 1
+X                    IDENTIFIER      Line: 2     Col: 12    Frequency: 1
+Total_sum_2024       IDENTIFIER      Line: 2     Col: 16    Frequency: 1
+42                   INTEGER         Line: 3     Col: 1     Frequency: 1
++100                 INTEGER         Line: 3     Col: 5     Frequency: 1
+-567                 INTEGER         Line: 3     Col: 11    Frequency: 1
+0                    INTEGER         Line: 3     Col: 17    Frequency: 1
+3.14                 FLOAT           Line: 4     Col: 1     Frequency: 1
++2.5                 FLOAT           Line: 4     Col: 7     Frequency: 1
+-0.123456            FLOAT           Line: 4     Col: 13    Frequency: 1
+1.5e10               FLOAT           Line: 4     Col: 24    Frequency: 1
+2.0E-3               FLOAT           Line: 4     Col: 32    Frequency: 1
+true                 BOOLEAN         Line: 5     Col: 1     Frequency: 1
+false                BOOLEAN         Line: 5     Col: 7     Frequency: 1
+(                    PUNCTUATOR      Line: 6     Col: 1     Frequency: 1
+)                    PUNCTUATOR      Line: 6     Col: 3     Frequency: 1
+{                    PUNCTUATOR      Line: 6     Col: 5     Frequency: 1
+}                    PUNCTUATOR      Line: 6     Col: 7     Frequency: 1
+[                    PUNCTUATOR      Line: 6     Col: 9     Frequency: 1
+]                    PUNCTUATOR      Line: 6     Col: 11    Frequency: 1
+,                    PUNCTUATOR      Line: 6     Col: 13    Frequency: 1
+;                    PUNCTUATOR      Line: 6     Col: 15    Frequency: 1
+:                    PUNCTUATOR      Line: 6     Col: 17    Frequency: 1
+==================================================================================
+Total Symbols: 23
+PS D:\cc> java src/ManualScanner.java test/test1.lang
+
+========== TOKEN LIST ==========
+<IDENTIFIER, "Variable", Line: 2, Col: 1>
+<IDENTIFIER, "X", Line: 2, Col: 12>
+<IDENTIFIER, "Total_sum_2024", Line: 2, Col: 16>
+<INTEGER, "42", Line: 3, Col: 1>
+<INTEGER, "+100", Line: 3, Col: 5>
+<INTEGER, "-567", Line: 3, Col: 11>
+<INTEGER, "0", Line: 3, Col: 17>
+<FLOAT, "3.14", Line: 4, Col: 1>
+<FLOAT, "+2.5", Line: 4, Col: 7>
+<FLOAT, "-0.123456", Line: 4, Col: 13>
+<FLOAT, "1.5e10", Line: 4, Col: 24>
+<FLOAT, "2.0E-3", Line: 4, Col: 32>
+<BOOLEAN, "true", Line: 5, Col: 1>
+<BOOLEAN, "false", Line: 5, Col: 7>
+<PUNCTUATOR, "(", Line: 6, Col: 1>
+<PUNCTUATOR, ")", Line: 6, Col: 3>
+<PUNCTUATOR, "{", Line: 6, Col: 5>
+<PUNCTUATOR, "}", Line: 6, Col: 7>
+<PUNCTUATOR, "[", Line: 6, Col: 9>
+<PUNCTUATOR, "]", Line: 6, Col: 11>
+<PUNCTUATOR, ",", Line: 6, Col: 13>
+<PUNCTUATOR, ";", Line: 6, Col: 15>
+<PUNCTUATOR, ":", Line: 6, Col: 17>
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 23
+Lines Processed: 7
+Comments Removed: 1
+Errors Found: 0
+
+Token Counts by Type:
+----------------------------------------
+FLOAT                    : 5
+BOOLEAN                  : 2
+PUNCTUATOR               : 9
+IDENTIFIER               : 3
+INTEGER                  : 4
+========================================
+
+? No lexical errors found!
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line   First Col    Frequency
+================================================================================
+Variable             IDENTIFIER      Line: 2     Col: 1     Frequency: 1
+X                    IDENTIFIER      Line: 2     Col: 12    Frequency: 1
+Total_sum_2024       IDENTIFIER      Line: 2     Col: 16    Frequency: 1
+42                   INTEGER         Line: 3     Col: 1     Frequency: 1
++100                 INTEGER         Line: 3     Col: 5     Frequency: 1
+-567                 INTEGER         Line: 3     Col: 11    Frequency: 1
+0                    INTEGER         Line: 3     Col: 17    Frequency: 1
+3.14                 FLOAT           Line: 4     Col: 1     Frequency: 1
++2.5                 FLOAT           Line: 4     Col: 7     Frequency: 1
+-0.123456            FLOAT           Line: 4     Col: 13    Frequency: 1
+1.5e10               FLOAT           Line: 4     Col: 24    Frequency: 1
+2.0E-3               FLOAT           Line: 4     Col: 32    Frequency: 1
+true                 BOOLEAN         Line: 5     Col: 1     Frequency: 1
+false                BOOLEAN         Line: 5     Col: 7     Frequency: 1
+(                    PUNCTUATOR      Line: 6     Col: 1     Frequency: 1
+)                    PUNCTUATOR      Line: 6     Col: 3     Frequency: 1
+{                    PUNCTUATOR      Line: 6     Col: 5     Frequency: 1
+}                    PUNCTUATOR      Line: 6     Col: 7     Frequency: 1
+[                    PUNCTUATOR      Line: 6     Col: 9     Frequency: 1
+]                    PUNCTUATOR      Line: 6     Col: 11    Frequency: 1
+,                    PUNCTUATOR      Line: 6     Col: 13    Frequency: 1
+;                    PUNCTUATOR      Line: 6     Col: 15    Frequency: 1
+:                    PUNCTUATOR      Line: 6     Col: 17    Frequency: 1
+================================================================================
+Total Symbols: 23
+PS D:\cc> java src/main.java test/test2.lang
+
+========== TOKEN LIST ==========
+<IDENTIFIER, "Result", Line: 2, Col: 1>
+<IDENTIFIER, "Total", Line: 2, Col: 10>
+<PUNCTUATOR, "(", Line: 2, Col: 15>
+<INTEGER, "42", Line: 2, Col: 17>
+<PUNCTUATOR, ",", Line: 2, Col: 19>
+<FLOAT, "3.14", Line: 2, Col: 21>
+<PUNCTUATOR, ")", Line: 2, Col: 26>
+<PUNCTUATOR, "[", Line: 2, Col: 28>
+<BOOLEAN, "true", Line: 2, Col: 30>
+<PUNCTUATOR, ",", Line: 2, Col: 34>
+<BOOLEAN, "false", Line: 2, Col: 36>
+<PUNCTUATOR, "]", Line: 2, Col: 42>
+<PUNCTUATOR, "{", Line: 2, Col: 44>
+<INTEGER, "-100", Line: 2, Col: 46>
+<PUNCTUATOR, ",", Line: 2, Col: 50>
+<FLOAT, "2.5e2", Line: 2, Col: 52>
+<PUNCTUATOR, "}", Line: 2, Col: 58>
+<PUNCTUATOR, ";", Line: 2, Col: 60>
+<IDENTIFIER, "Point2", Line: 4, Col: 1>
+<IDENTIFIER, "D", Line: 4, Col: 7>
+<PUNCTUATOR, "(", Line: 4, Col: 8>
+<IDENTIFIER, "X_coord", Line: 4, Col: 10>
+<PUNCTUATOR, ",", Line: 4, Col: 17>
+<IDENTIFIER, "Y_coord", Line: 4, Col: 19>
+<PUNCTUATOR, ")", Line: 4, Col: 27>
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 25
+Lines Processed: 4
+Comments Removed: 2
+Errors Found: 1
+
+Token Counts by Type:
+----------------------------------------
+INTEGER                  : 2
+FLOAT                    : 2
+IDENTIFIER               : 6
+BOOLEAN                  : 2
+PUNCTUATOR               : 13
+========================================
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line First Col  Frequency
+==================================================================================
+Result               IDENTIFIER      Line: 2     Col: 1     Frequency: 1
+Total                IDENTIFIER      Line: 2     Col: 10    Frequency: 1
+(                    PUNCTUATOR      Line: 2     Col: 15    Frequency: 2
+42                   INTEGER         Line: 2     Col: 17    Frequency: 1
+,                    PUNCTUATOR      Line: 2     Col: 19    Frequency: 4
+3.14                 FLOAT           Line: 2     Col: 21    Frequency: 1
+)                    PUNCTUATOR      Line: 2     Col: 26    Frequency: 2
+[                    PUNCTUATOR      Line: 2     Col: 28    Frequency: 1
+true                 BOOLEAN         Line: 2     Col: 30    Frequency: 1
+false                BOOLEAN         Line: 2     Col: 36    Frequency: 1
+]                    PUNCTUATOR      Line: 2     Col: 42    Frequency: 1
+{                    PUNCTUATOR      Line: 2     Col: 44    Frequency: 1
+-100                 INTEGER         Line: 2     Col: 46    Frequency: 1
+2.5e2                FLOAT           Line: 2     Col: 52    Frequency: 1
+}                    PUNCTUATOR      Line: 2     Col: 58    Frequency: 1
+;                    PUNCTUATOR      Line: 2     Col: 60    Frequency: 1
+Point2               IDENTIFIER      Line: 4     Col: 1     Frequency: 1
+D                    IDENTIFIER      Line: 4     Col: 7     Frequency: 1
+X_coord              IDENTIFIER      Line: 4     Col: 10    Frequency: 1
+Y_coord              IDENTIFIER      Line: 4     Col: 19    Frequency: 1
+==================================================================================
+Total Symbols: 20
+PS D:\cc> java src/ManualScanner.java test/test2.lang
+Error at Line 2, Col 8: Invalid character '='
+
+========== TOKEN LIST ==========
+<IDENTIFIER, "Result", Line: 2, Col: 1>
+<IDENTIFIER, "Total", Line: 2, Col: 10>
+<PUNCTUATOR, "(", Line: 2, Col: 15>
+<INTEGER, "42", Line: 2, Col: 17>
+<PUNCTUATOR, ",", Line: 2, Col: 19>
+<FLOAT, "3.14", Line: 2, Col: 21>
+<PUNCTUATOR, ")", Line: 2, Col: 26>
+<PUNCTUATOR, "[", Line: 2, Col: 28>
+<BOOLEAN, "true", Line: 2, Col: 30>
+<PUNCTUATOR, ",", Line: 2, Col: 34>
+<BOOLEAN, "false", Line: 2, Col: 36>
+<PUNCTUATOR, "]", Line: 2, Col: 42>
+<PUNCTUATOR, "{", Line: 2, Col: 44>
+<INTEGER, "-100", Line: 2, Col: 46>
+<PUNCTUATOR, ",", Line: 2, Col: 50>
+<FLOAT, "2.5e2", Line: 2, Col: 52>
+<PUNCTUATOR, "}", Line: 2, Col: 58>
+<PUNCTUATOR, ";", Line: 2, Col: 60>
+<IDENTIFIER, "Point2", Line: 4, Col: 1>
+<IDENTIFIER, "D", Line: 4, Col: 7>
+<PUNCTUATOR, "(", Line: 4, Col: 8>
+<IDENTIFIER, "X_coord", Line: 4, Col: 10>
+<PUNCTUATOR, ",", Line: 4, Col: 17>
+<IDENTIFIER, "Y_coord", Line: 4, Col: 19>
+<PUNCTUATOR, ")", Line: 4, Col: 27>
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 25
+Lines Processed: 5
+Comments Removed: 2
+Errors Found: 1
+
+Token Counts by Type:
+----------------------------------------
+FLOAT                    : 2
+BOOLEAN                  : 2
+PUNCTUATOR               : 13
+IDENTIFIER               : 6
+INTEGER                  : 2
+========================================
+
+========== ERROR REPORT ==========
+Total Errors Found: 1
+==================================================
+
+Errors by Type:
+  INVALID_CHARACTER        : 1
+
+Detailed Error List:
+--------------------------------------------------
+[INVALID_CHARACTER] Line 2, Col 8: '=' - Invalid character not recognized by the language
+==================================================
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line   First Col    Frequency
+================================================================================
+Result               IDENTIFIER      Line: 2     Col: 1     Frequency: 1
+Total                IDENTIFIER      Line: 2     Col: 10    Frequency: 1
+(                    PUNCTUATOR      Line: 2     Col: 15    Frequency: 2
+42                   INTEGER         Line: 2     Col: 17    Frequency: 1
+,                    PUNCTUATOR      Line: 2     Col: 19    Frequency: 4
+3.14                 FLOAT           Line: 2     Col: 21    Frequency: 1
+)                    PUNCTUATOR      Line: 2     Col: 26    Frequency: 2
+[                    PUNCTUATOR      Line: 2     Col: 28    Frequency: 1
+true                 BOOLEAN         Line: 2     Col: 30    Frequency: 1
+false                BOOLEAN         Line: 2     Col: 36    Frequency: 1
+]                    PUNCTUATOR      Line: 2     Col: 42    Frequency: 1
+{                    PUNCTUATOR      Line: 2     Col: 44    Frequency: 1
+-100                 INTEGER         Line: 2     Col: 46    Frequency: 1
+2.5e2                FLOAT           Line: 2     Col: 52    Frequency: 1
+}                    PUNCTUATOR      Line: 2     Col: 58    Frequency: 1
+;                    PUNCTUATOR      Line: 2     Col: 60    Frequency: 1
+Point2               IDENTIFIER      Line: 4     Col: 1     Frequency: 1
+D                    IDENTIFIER      Line: 4     Col: 7     Frequency: 1
+X_coord              IDENTIFIER      Line: 4     Col: 10    Frequency: 1
+Y_coord              IDENTIFIER      Line: 4     Col: 19    Frequency: 1
+================================================================================
+Total Symbols: 20
+PS D:\cc> java src/main.java test/test3.lang
+
+========== TOKEN LIST ==========
+<IDENTIFIER, "Identifier_1", Line: 1, Col: 1>
+<IDENTIFIER, "X", Line: 1, Col: 15>
+<IDENTIFIER, "Y_2026", Line: 1, Col: 18>
+<INTEGER, "123", Line: 2, Col: 1>
+<INTEGER, "+456", Line: 2, Col: 6>
+<INTEGER, "-789", Line: 2, Col: 12>
+<FLOAT, "3.14159", Line: 3, Col: 1>
+<FLOAT, "+2.718", Line: 3, Col: 10>
+<FLOAT, "-0.001", Line: 3, Col: 18>
+<INTEGER, "1", Line: 3, Col: 26>
+<INTEGER, "6", Line: 3, Col: 28>
+<FLOAT, "2.3E-4", Line: 3, Col: 31>
+<BOOLEAN, "true", Line: 4, Col: 1>
+<BOOLEAN, "false", Line: 4, Col: 6>
+<PUNCTUATOR, "(", Line: 5, Col: 1>
+<PUNCTUATOR, ")", Line: 5, Col: 3>
+<PUNCTUATOR, "{", Line: 5, Col: 5>
+<PUNCTUATOR, "}", Line: 5, Col: 7>
+<PUNCTUATOR, "[", Line: 5, Col: 9>
+<PUNCTUATOR, "]", Line: 5, Col: 11>
+<PUNCTUATOR, ",", Line: 5, Col: 13>
+<PUNCTUATOR, ";", Line: 5, Col: 15>
+<PUNCTUATOR, ":", Line: 5, Col: 17>
+<FLOAT, "1.2", Line: 10, Col: 1>
+<BOOLEAN, "true", Line: 11, Col: 1>
+<IDENTIFIER, "This", Line: 14, Col: 1>
+<IDENTIFIER, "Identifier", Line: 14, Col: 5>
+<IDENTIFIER, "Is", Line: 14, Col: 15>
+<IDENTIFIER, "Way", Line: 14, Col: 17>
+<IDENTIFIER, "Too", Line: 14, Col: 20>
+<IDENTIFIER, "Long", Line: 14, Col: 23>
+<IDENTIFIER, "And", Line: 14, Col: 27>
+<IDENTIFIER, "Exceeds", Line: 14, Col: 30>
+<IDENTIFIER, "Thirty", Line: 14, Col: 37>
+<IDENTIFIER, "One", Line: 14, Col: 43>
+<IDENTIFIER, "Characters", Line: 14, Col: 46>
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 36
+Lines Processed: 14
+Comments Removed: 8
+Errors Found: 22
+
+Token Counts by Type:
+----------------------------------------
+INTEGER                  : 5
+FLOAT                    : 5
+IDENTIFIER               : 14
+BOOLEAN                  : 3
+PUNCTUATOR               : 9
+========================================
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line First Col  Frequency
+==================================================================================
+Identifier_1         IDENTIFIER      Line: 1     Col: 1     Frequency: 1
+X                    IDENTIFIER      Line: 1     Col: 15    Frequency: 1
+Y_2026               IDENTIFIER      Line: 1     Col: 18    Frequency: 1
+123                  INTEGER         Line: 2     Col: 1     Frequency: 1
++456                 INTEGER         Line: 2     Col: 6     Frequency: 1
+-789                 INTEGER         Line: 2     Col: 12    Frequency: 1
+3.14159              FLOAT           Line: 3     Col: 1     Frequency: 1
++2.718               FLOAT           Line: 3     Col: 10    Frequency: 1
+-0.001               FLOAT           Line: 3     Col: 18    Frequency: 1
+1                    INTEGER         Line: 3     Col: 26    Frequency: 1
+6                    INTEGER         Line: 3     Col: 28    Frequency: 1
+2.3E-4               FLOAT           Line: 3     Col: 31    Frequency: 1
+true                 BOOLEAN         Line: 4     Col: 1     Frequency: 2
+false                BOOLEAN         Line: 4     Col: 6     Frequency: 1
+(                    PUNCTUATOR      Line: 5     Col: 1     Frequency: 1
+)                    PUNCTUATOR      Line: 5     Col: 3     Frequency: 1
+{                    PUNCTUATOR      Line: 5     Col: 5     Frequency: 1
+}                    PUNCTUATOR      Line: 5     Col: 7     Frequency: 1
+[                    PUNCTUATOR      Line: 5     Col: 9     Frequency: 1
+]                    PUNCTUATOR      Line: 5     Col: 11    Frequency: 1
+,                    PUNCTUATOR      Line: 5     Col: 13    Frequency: 1
+;                    PUNCTUATOR      Line: 5     Col: 15    Frequency: 1
+:                    PUNCTUATOR      Line: 5     Col: 17    Frequency: 1
+1.2                  FLOAT           Line: 10    Col: 1     Frequency: 1
+This                 IDENTIFIER      Line: 14    Col: 1     Frequency: 1
+Identifier           IDENTIFIER      Line: 14    Col: 5     Frequency: 1
+Is                   IDENTIFIER      Line: 14    Col: 15    Frequency: 1
+Way                  IDENTIFIER      Line: 14    Col: 17    Frequency: 1
+Too                  IDENTIFIER      Line: 14    Col: 20    Frequency: 1
+Long                 IDENTIFIER      Line: 14    Col: 23    Frequency: 1
+And                  IDENTIFIER      Line: 14    Col: 27    Frequency: 1
+Exceeds              IDENTIFIER      Line: 14    Col: 30    Frequency: 1
+Thirty               IDENTIFIER      Line: 14    Col: 37    Frequency: 1
+One                  IDENTIFIER      Line: 14    Col: 43    Frequency: 1
+Characters           IDENTIFIER      Line: 14    Col: 46    Frequency: 1
+==================================================================================
+Total Symbols: 35
+PS D:\cc> java src/ManualScanner.java test/test3.lang
+Error at Line 3, Col 27: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 7, Col 1: Malformed literal '1.2345678' - Float cannot have more than 6 digits after decimal point
+Error at Line 8, Col 3: Malformed literal '.' - Float must start with a digit, not decimal point
+Error at Line 9, Col 1: Malformed literal '.' - Float must start with a digit, not decimal point
+Error at Line 10, Col 4: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 1: Invalid identifier 'l' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 2: Invalid identifier 'o' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 3: Invalid identifier 'w' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 4: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 5: Invalid identifier 'r' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 6: Invalid identifier 'c' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 7: Invalid identifier 'a' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 8: Invalid identifier 's' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 9: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 13, Col 1: Invalid character '@'
+Error at Line 13, Col 2: Invalid identifier 'i' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 13, Col 3: Invalid identifier 'n' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 13, Col 4: Invalid identifier 'v' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 13, Col 5: Invalid identifier 'a' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 13, Col 6: Invalid identifier 'l' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 13, Col 7: Invalid identifier 'i' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 13, Col 8: Invalid identifier 'd' - Identifiers must start with uppercase letter (A-Z)
+
+========== TOKEN LIST ==========
+<IDENTIFIER, "Identifier_1", Line: 1, Col: 1>
+<IDENTIFIER, "X", Line: 1, Col: 15>
+<IDENTIFIER, "Y_2026", Line: 1, Col: 18>
+<INTEGER, "123", Line: 2, Col: 1>
+<INTEGER, "+456", Line: 2, Col: 6>
+<INTEGER, "-789", Line: 2, Col: 12>
+<FLOAT, "3.14159", Line: 3, Col: 1>
+<FLOAT, "+2.718", Line: 3, Col: 10>
+<FLOAT, "-0.001", Line: 3, Col: 18>
+<INTEGER, "1", Line: 3, Col: 26>
+<INTEGER, "6", Line: 3, Col: 28>
+<FLOAT, "2.3E-4", Line: 3, Col: 31>
+<BOOLEAN, "true", Line: 4, Col: 1>
+<BOOLEAN, "false", Line: 4, Col: 6>
+<PUNCTUATOR, "(", Line: 5, Col: 1>
+<PUNCTUATOR, ")", Line: 5, Col: 3>
+<PUNCTUATOR, "{", Line: 5, Col: 5>
+<PUNCTUATOR, "}", Line: 5, Col: 7>
+<PUNCTUATOR, "[", Line: 5, Col: 9>
+<PUNCTUATOR, "]", Line: 5, Col: 11>
+<PUNCTUATOR, ",", Line: 5, Col: 13>
+<PUNCTUATOR, ";", Line: 5, Col: 15>
+<PUNCTUATOR, ":", Line: 5, Col: 17>
+<INTEGER, "8", Line: 7, Col: 9>
+<INTEGER, "12", Line: 8, Col: 1>
+<INTEGER, "789", Line: 9, Col: 2>
+<FLOAT, "1.2", Line: 10, Col: 1>
+<BOOLEAN, "true", Line: 11, Col: 1>
+<IDENTIFIER, "This", Line: 14, Col: 1>
+<IDENTIFIER, "Identifier", Line: 14, Col: 5>
+<IDENTIFIER, "Is", Line: 14, Col: 15>
+<IDENTIFIER, "Way", Line: 14, Col: 17>
+<IDENTIFIER, "Too", Line: 14, Col: 20>
+<IDENTIFIER, "Long", Line: 14, Col: 23>
+<IDENTIFIER, "And", Line: 14, Col: 27>
+<IDENTIFIER, "Exceeds", Line: 14, Col: 30>
+<IDENTIFIER, "Thirty", Line: 14, Col: 37>
+<IDENTIFIER, "One", Line: 14, Col: 43>
+<IDENTIFIER, "Characters", Line: 14, Col: 46>
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 39
+Lines Processed: 15
+Comments Removed: 8
+Errors Found: 22
+
+Token Counts by Type:
+----------------------------------------
+FLOAT                    : 5
+BOOLEAN                  : 3
+PUNCTUATOR               : 9
+IDENTIFIER               : 14
+INTEGER                  : 8
+========================================
+
+========== ERROR REPORT ==========
+Total Errors Found: 22
+==================================================
+
+Errors by Type:
+  INVALID_IDENTIFIER       : 18
+  MALFORMED_LITERAL        : 3
+  INVALID_CHARACTER        : 1
+
+Detailed Error List:
+--------------------------------------------------
+[INVALID_IDENTIFIER] Line 3, Col 27: 'e' - Identifiers must start with uppercase letter (A-Z)
+[MALFORMED_LITERAL] Line 7, Col 1: '1.2345678' - Float cannot have more than 6 digits after decimal point
+[MALFORMED_LITERAL] Line 8, Col 3: '.' - Float must start with a digit, not decimal point
+[MALFORMED_LITERAL] Line 9, Col 1: '.' - Float must start with a digit, not decimal point
+[INVALID_IDENTIFIER] Line 10, Col 4: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 1: 'l' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 2: 'o' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 3: 'w' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 4: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 5: 'r' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 6: 'c' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 7: 'a' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 8: 's' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 9: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_CHARACTER] Line 13, Col 1: '@' - Invalid character not recognized by the language
+[INVALID_IDENTIFIER] Line 13, Col 2: 'i' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 13, Col 3: 'n' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 13, Col 4: 'v' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 13, Col 5: 'a' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 13, Col 6: 'l' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 13, Col 7: 'i' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 13, Col 8: 'd' - Identifiers must start with uppercase letter (A-Z)
+==================================================
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line   First Col    Frequency
+================================================================================
+Identifier_1         IDENTIFIER      Line: 1     Col: 1     Frequency: 1
+X                    IDENTIFIER      Line: 1     Col: 15    Frequency: 1
+Y_2026               IDENTIFIER      Line: 1     Col: 18    Frequency: 1
+123                  INTEGER         Line: 2     Col: 1     Frequency: 1
++456                 INTEGER         Line: 2     Col: 6     Frequency: 1
+-789                 INTEGER         Line: 2     Col: 12    Frequency: 1
+3.14159              FLOAT           Line: 3     Col: 1     Frequency: 1
++2.718               FLOAT           Line: 3     Col: 10    Frequency: 1
+-0.001               FLOAT           Line: 3     Col: 18    Frequency: 1
+1                    INTEGER         Line: 3     Col: 26    Frequency: 1
+6                    INTEGER         Line: 3     Col: 28    Frequency: 1
+2.3E-4               FLOAT           Line: 3     Col: 31    Frequency: 1
+true                 BOOLEAN         Line: 4     Col: 1     Frequency: 2
+false                BOOLEAN         Line: 4     Col: 6     Frequency: 1
+(                    PUNCTUATOR      Line: 5     Col: 1     Frequency: 1
+)                    PUNCTUATOR      Line: 5     Col: 3     Frequency: 1
+{                    PUNCTUATOR      Line: 5     Col: 5     Frequency: 1
+}                    PUNCTUATOR      Line: 5     Col: 7     Frequency: 1
+[                    PUNCTUATOR      Line: 5     Col: 9     Frequency: 1
+]                    PUNCTUATOR      Line: 5     Col: 11    Frequency: 1
+,                    PUNCTUATOR      Line: 5     Col: 13    Frequency: 1
+;                    PUNCTUATOR      Line: 5     Col: 15    Frequency: 1
+:                    PUNCTUATOR      Line: 5     Col: 17    Frequency: 1
+8                    INTEGER         Line: 7     Col: 9     Frequency: 1
+12                   INTEGER         Line: 8     Col: 1     Frequency: 1
+789                  INTEGER         Line: 9     Col: 2     Frequency: 1
+1.2                  FLOAT           Line: 10    Col: 1     Frequency: 1
+This                 IDENTIFIER      Line: 14    Col: 1     Frequency: 1
+Identifier           IDENTIFIER      Line: 14    Col: 5     Frequency: 1
+Is                   IDENTIFIER      Line: 14    Col: 15    Frequency: 1
+Way                  IDENTIFIER      Line: 14    Col: 17    Frequency: 1
+Too                  IDENTIFIER      Line: 14    Col: 20    Frequency: 1
+Long                 IDENTIFIER      Line: 14    Col: 23    Frequency: 1
+And                  IDENTIFIER      Line: 14    Col: 27    Frequency: 1
+Exceeds              IDENTIFIER      Line: 14    Col: 30    Frequency: 1
+Thirty               IDENTIFIER      Line: 14    Col: 37    Frequency: 1
+One                  IDENTIFIER      Line: 14    Col: 43    Frequency: 1
+Characters           IDENTIFIER      Line: 14    Col: 46    Frequency: 1
+================================================================================
+Total Symbols: 38
+PS D:\cc> java src/main.java test/test4.lang
+
+========== TOKEN LIST ==========
+<IDENTIFIER, "Abc", Line: 6, Col: 13>
+<FLOAT, "1.2", Line: 10, Col: 1>
+<FLOAT, "1.2", Line: 11, Col: 1>
+<IDENTIFIER, "E", Line: 11, Col: 4>
+<FLOAT, "1.2", Line: 12, Col: 1>
+<FLOAT, "1.2", Line: 13, Col: 1>
+<IDENTIFIER, "T", Line: 14, Col: 1>
+<IDENTIFIER, "R", Line: 14, Col: 2>
+<IDENTIFIER, "U", Line: 14, Col: 3>
+<IDENTIFIER, "E", Line: 14, Col: 4>
+<IDENTIFIER, "False", Line: 15, Col: 1>
+<INTEGER, "42", Line: 18, Col: 1>
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 12
+Lines Processed: 18
+Comments Removed: 2
+Errors Found: 44
+
+Token Counts by Type:
+----------------------------------------
+INTEGER                  : 1
+FLOAT                    : 4
+IDENTIFIER               : 7
+BOOLEAN                  : 0
+PUNCTUATOR               : 0
+========================================
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line First Col  Frequency
+==================================================================================
+Abc                  IDENTIFIER      Line: 6     Col: 13    Frequency: 1
+1.2                  FLOAT           Line: 10    Col: 1     Frequency: 4
+E                    IDENTIFIER      Line: 11    Col: 4     Frequency: 2
+T                    IDENTIFIER      Line: 14    Col: 1     Frequency: 1
+R                    IDENTIFIER      Line: 14    Col: 2     Frequency: 1
+U                    IDENTIFIER      Line: 14    Col: 3     Frequency: 1
+False                IDENTIFIER      Line: 15    Col: 1     Frequency: 1
+42                   INTEGER         Line: 18    Col: 1     Frequency: 1
+==================================================================================
+Total Symbols: 8
+PS D:\cc> java src/ManualScanner.java test/test4.lang
+Error at Line 2, Col 1: Invalid character '@'
+Error at Line 3, Col 1: Invalid character '$'
+Error at Line 4, Col 1: Invalid character '^'
+Error at Line 5, Col 1: Invalid character '%'
+Error at Line 6, Col 1: Malformed literal '123.4567891' - Float cannot have more than 6 digits after decimal point        
+Error at Line 7, Col 1: Malformed literal '.' - Float must start with a digit, not decimal point
+Error at Line 8, Col 1: Malformed literal '.' - Float must start with a digit, not decimal point
+Error at Line 9, Col 2: Malformed literal '.' - Float must start with a digit, not decimal point
+Error at Line 10, Col 4: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 4: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 12, Col 10: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 14, Col 1: Invalid identifier 's' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 14, Col 4: Invalid identifier 'r' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 14, Col 7: Invalid identifier 'w' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 14, Col 8: Invalid identifier 'i' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 14, Col 11: Invalid identifier 'l' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 14, Col 12: Invalid identifier 'o' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 14, Col 13: Invalid identifier 'w' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 14, Col 14: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 14, Col 15: Invalid identifier 'r' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 2: Invalid identifier 'u' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 3: Invalid identifier 'n' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 4: Invalid identifier 'd' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 5: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 6: Invalid identifier 'r' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 7: Invalid identifier 's' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 8: Invalid identifier 'c' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 9: Invalid identifier 'o' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 10: Invalid identifier 'r' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 15, Col 11: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 16, Col 3: Invalid identifier 'e' - Identifiers must start with uppercase letter (A-Z)
+Error at Line 16, Col 4: Invalid identifier 'x' - Identifiers must start with uppercase letter (A-Z)
+
+========== TOKEN LIST ==========
+<INTEGER, "10", Line: 6, Col: 11>
+<IDENTIFIER, "Abc", Line: 6, Col: 13>
+<INTEGER, "123", Line: 8, Col: 2>
+<INTEGER, "1", Line: 9, Col: 1>
+<FLOAT, "1.2", Line: 10, Col: 1>
+<FLOAT, "1.2", Line: 11, Col: 1>
+<IDENTIFIER, "E", Line: 11, Col: 4>
+<FLOAT, "1.2", Line: 12, Col: 1>
+<FLOAT, "1.2", Line: 12, Col: 7>
+<IDENTIFIER, "T", Line: 12, Col: 13>
+<IDENTIFIER, "R", Line: 12, Col: 14>
+<IDENTIFIER, "U", Line: 12, Col: 15>
+<IDENTIFIER, "E", Line: 12, Col: 16>
+<IDENTIFIER, "False", Line: 13, Col: 1>
+<INTEGER, "42", Line: 16, Col: 1>
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 15
+Lines Processed: 17
+Comments Removed: 2
+Errors Found: 32
+
+Token Counts by Type:
+----------------------------------------
+FLOAT                    : 4
+IDENTIFIER               : 7
+INTEGER                  : 4
+========================================
+
+========== ERROR REPORT ==========
+Total Errors Found: 32
+==================================================
+
+Errors by Type:
+  MALFORMED_LITERAL        : 4
+  INVALID_IDENTIFIER       : 24
+  INVALID_CHARACTER        : 4
+
+Detailed Error List:
+--------------------------------------------------
+[INVALID_CHARACTER] Line 2, Col 1: '@' - Invalid character not recognized by the language
+[INVALID_CHARACTER] Line 3, Col 1: '$' - Invalid character not recognized by the language
+[INVALID_CHARACTER] Line 4, Col 1: '^' - Invalid character not recognized by the language
+[INVALID_CHARACTER] Line 5, Col 1: '%' - Invalid character not recognized by the language
+[MALFORMED_LITERAL] Line 6, Col 1: '123.4567891' - Float cannot have more than 6 digits after decimal point
+[MALFORMED_LITERAL] Line 7, Col 1: '.' - Float must start with a digit, not decimal point
+[MALFORMED_LITERAL] Line 8, Col 1: '.' - Float must start with a digit, not decimal point
+[MALFORMED_LITERAL] Line 9, Col 2: '.' - Float must start with a digit, not decimal point
+[INVALID_IDENTIFIER] Line 10, Col 4: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 4: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 12, Col 10: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 14, Col 1: 's' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 14, Col 4: 'r' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 14, Col 7: 'w' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 14, Col 8: 'i' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 14, Col 11: 'l' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 14, Col 12: 'o' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 14, Col 13: 'w' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 14, Col 14: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 14, Col 15: 'r' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 2: 'u' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 3: 'n' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 4: 'd' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 5: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 6: 'r' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 7: 's' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 8: 'c' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 9: 'o' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 10: 'r' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 15, Col 11: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 16, Col 3: 'e' - Identifiers must start with uppercase letter (A-Z)
+[INVALID_IDENTIFIER] Line 16, Col 4: 'x' - Identifiers must start with uppercase letter (A-Z)
+==================================================
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line   First Col    Frequency
+================================================================================
+10                   INTEGER         Line: 6     Col: 11    Frequency: 1
+Abc                  IDENTIFIER      Line: 6     Col: 13    Frequency: 1
+123                  INTEGER         Line: 8     Col: 2     Frequency: 1
+1                    INTEGER         Line: 9     Col: 1     Frequency: 1
+1.2                  FLOAT           Line: 10    Col: 1     Frequency: 4
+E                    IDENTIFIER      Line: 11    Col: 4     Frequency: 2
+T                    IDENTIFIER      Line: 12    Col: 13    Frequency: 1
+R                    IDENTIFIER      Line: 12    Col: 14    Frequency: 1
+U                    IDENTIFIER      Line: 12    Col: 15    Frequency: 1
+False                IDENTIFIER      Line: 13    Col: 1     Frequency: 1
+42                   INTEGER         Line: 16    Col: 1     Frequency: 1
+================================================================================
+Total Symbols: 11
+PS D:\cc> java src/main.java test/test5.lang
+
+========== TOKEN LIST ==========
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 0
+Lines Processed: 6
+Comments Removed: 4
+Errors Found: 0
+
+Token Counts by Type:
+----------------------------------------
+INTEGER                  : 0
+FLOAT                    : 0
+IDENTIFIER               : 0
+BOOLEAN                  : 0
+PUNCTUATOR               : 0
+========================================
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line First Col  Frequency
+==================================================================================
+==================================================================================
+Total Symbols: 0
+PS D:\cc> java src/ManualScanner.java test/test5.lang
+
+========== TOKEN LIST ==========
+==================================================
+
+========== STATISTICS ==========
+Total Tokens: 0
+Lines Processed: 7
+Comments Removed: 4
+Errors Found: 0
+
+Token Counts by Type:
+----------------------------------------
+========================================
+
+? No lexical errors found!
+
+========== SYMBOL TABLE ==========
+Name                 Type            First Line   First Col    Frequency
+================================================================================
+================================================================================
+Total Symbols: 0

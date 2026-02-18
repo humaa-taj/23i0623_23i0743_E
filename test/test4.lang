@@ -1,0 +1,18 @@
+## File with only errors to test error reporting
+@
+$
+^
+%
+123.45678910Abc    ## too many decimals
+.
+.123
+1.
+1.2e
+1.2E
+1.2e+
+1.2e-
+TRUE
+False
+startswithlower
+_underscore
+42extra
